@@ -1,0 +1,6 @@
+virtvenv/Include/
+virtvenv/Lib/
+virtvenv/Scripts/
+virtvenv/pyvenv.cfg
+__pycache__/
+*.pyc
